@@ -1,0 +1,63 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #000;
+    color: white;
+}
+
+/* CENTER CONTAINER */
+.container {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+/* TITLE */
+h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+/* SUBTEXT */
+p {
+    color: #aaa;
+}
+
+/* INPUT BOX */
+select {
+    padding: 12px;
+    margin: 10px;
+    border-radius: 8px;
+    border: none;
+    background: #111;
+    color: white;
+    font-size: 15px;
+}
+
+/* BUTTON */
+button {
+    padding: 12px 25px;
+    background: linear-gradient(45deg, #ff00cc, #3333ff);
+    border: none;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+/* RESULT CARD */
+.result {
+    margin-top: 40px;
+    width: 60%;
+    margin-left: auto;
+    margin-right: auto;
+    background: #111;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: left;
+    box-shadow: 0px 0px 20px rgba(255,255,255,0.1);
+}
+
+.result h2 {
+    color: #00e5ff;
+}

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>AI Career Tool</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+<h1>🤖 AI Career Recommendation</h1>
+<p>Select your skills and interests</p>
+
+<select id="skill">
+    <option>Programming</option>
+    <option>Design</option>
+    <option>Data Analysis</option>
+    <option>Communication</option>
+    <option>Problem Solving</option>
+</select>
+
+<select id="interest">
+    <option>Technology</option>
+    <option>Creativity</option>
+    <option>Business</option>
+    <option>Management</option>
+    <option>Research</option>
+</select>
+
+<br>
+
+<button onclick="suggest()">Get Recommendation</button>
+
+<div class="result" id="output"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
